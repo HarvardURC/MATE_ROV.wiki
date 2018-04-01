@@ -1,4 +1,4 @@
-## Arduino Communications Module
+### Arduino Communications Module
 
 TODO: merge the two files for this into just one.
 
