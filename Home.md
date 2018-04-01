@@ -7,3 +7,5 @@ Welcome to the MATE_ROV wiki!
 [Arduino Communcations](https://github.com/HarvardURC/MATE_ROV/wiki/Arduino-Communications)
 
 [Camera Display](https://github.com/HarvardURC/MATE_ROV/wiki/Camera-Display)
+
+[GUI](https://github.com/HarvardURC/MATE_ROV/wiki/GUI)
