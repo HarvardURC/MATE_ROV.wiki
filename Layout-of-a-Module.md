@@ -1,1 +1,0 @@
-Timothy Tamm has everything you need to know about this here: [Writing robomodules modules](https://github.com/HarvardURC/robomodules/blob/master/README.md#writing-robomodules-modules).
