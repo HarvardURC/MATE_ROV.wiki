@@ -2,7 +2,7 @@ Welcome to the MATE_ROV wiki!
 
 ## Modules
 
-[Readme for Robomodules](https://github.com/HarvardURC/robomodules/blob/master/README.md)
+[Everything about Modules](https://github.com/HarvardURC/robomodules/blob/master/README.md)
 
 [Joystick](https://github.com/HarvardURC/MATE_ROV/wiki/Joystick)
 
